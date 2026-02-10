@@ -1,0 +1,50 @@
+git
+cd Desktop
+cd prep_during_maternity
+mkdir project
+ls
+cd project
+git init
+touch names.txt
+type nul > names.txt
+git status
+git add names.txt
+get status
+git status
+git commit -m "testing for first time"
+git config --global user.email "uma.mutukuloju@gmail.com"
+git commit -m "testing for first time"
+git status
+vi names.txt
+echo "first line for editing" > names.txt
+git remote add origin https://github.com/yashaswiniuma/dsa-practice.git
+git remote -v
+git push origin master
+git clone https://github.com/yashaswiniuma/DSA-Bootcamp-Java.git
+type DSA-Bootcamp-Java/
+cd DSA-Bootcamp-Java
+type README.md
+get remote -v
+git remote -v
+git remote add upstream https://github.com/kunal-kushwaha/DSA-Bootcamp-Java.git
+git remote -v
+vi README.md
+edit README.md
+git status
+git branch kunal
+git status
+git branch yashaswini
+git checkout yashaswini
+git status
+git add .
+git status
+git commit -m "yash edited readme line"
+git status
+git log
+cd .
+cd ..
+git clone https://github.com/yashaswiniuma/dsa-practice.git
+cd dsa-practice
+git push origin main
+history
+doskey /history > command_history.next
